@@ -1,0 +1,6 @@
+document.write(Math.ceil(8.23)+"<br>")
+document.write(Math.floor(8.23)+"<br>")
+document.write(Math.round(7.45)+"<br>")
+document.write(Math.max(8,49,45,23,25,56)+"<br>")
+document.write(Math.min(8,49,45,23,25,56)+"<br>")
+document.write(Math.random()*10)

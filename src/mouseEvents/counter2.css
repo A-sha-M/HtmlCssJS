@@ -1,0 +1,88 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: grid;
+    place-content: center;
+    gap: 1rem;
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: #f4f6f9;
+    color: #1e293b;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+h1 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #64748b;
+}
+
+#one {
+    font-size: 4rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    line-height: 1.1;
+    color: #0f172a;
+    margin: 0.25rem 0 0.75rem;
+}
+
+/* Keep buttons side by side in the grid */
+.actions {
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+button {
+    font-family: inherit;
+    font-size: 1.125rem;
+    font-weight: 600;
+    padding: 0.65rem 1.25rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.12s ease, background-color 0.15s ease;
+}
+
+button:hover {
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+button:nth-of-type(1) {
+    background-color: #16a34a;
+    color: #ffffff;
+}
+
+button:nth-of-type(1):hover {
+    background-color: #15803d;
+}
+
+button:nth-of-type(2) {
+    background-color: #dc2626;
+    color: #ffffff;
+}
+
+button:nth-of-type(2):hover {
+    background-color: #b91c1c;
+}
+
+button:nth-of-type(3) {
+    background-color: #e2e8f0;
+    color: #334155;
+}
+
+button:nth-of-type(3):hover {
+    background-color: #cbd5e1;
+}
